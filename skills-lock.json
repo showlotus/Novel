@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "chinese-novelist": {
+      "source": "penglonghuang/chinese-novelist-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "dee48ec34a5d100bba890cba33110de80d516eb2791a586c900b14b0711bff11"
+    }
+  }
+}
